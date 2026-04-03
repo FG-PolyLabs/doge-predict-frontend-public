@@ -1,0 +1,10 @@
+.env
+public/
+resources/_gen/
+.hugo_build.lock
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

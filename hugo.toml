@@ -1,0 +1,16 @@
+baseURL = "/"
+languageCode = "en-us"
+title = "Doge Predict"
+theme = "public"
+
+[params]
+  description = "Crypto betting analytics and strategy insights"
+  [params.gcs.data]
+    bucket = ""
+  [params.github.data]
+    repo = ""
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
